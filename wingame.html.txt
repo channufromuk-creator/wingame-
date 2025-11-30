@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click & Win Reward</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #1d1d1d, #333);
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 120px;
+    }
+    h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    #btn {
+      padding: 18px 40px;
+      background: gold;
+      color: black;
+      border: none;
+      border-radius: 12px;
+      font-size: 24px;
+      cursor: pointer;
+      transition: 0.2s;
+      font-weight: bold;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+    #btn:hover {
+      transform: scale(1.1);
+      background: #ffdb4d;
+    }
+    #msg {
+      margin-top: 25px;
+      font-size: 28px;
+      display: none;
+      animation: fadeIn 1s;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+<h1>🎉 Click Below to Win Your Reward! 🎉</h1>
+
+<button id="btn" onclick="win()">CLICK & WIN</button>
+<p id="msg">🎁 You Win! Redirecting…</p>
+
+<script>
+  function win() {
+    document.getElementById("msg").style.display = "block";
+    setTimeout(() => {
+      window.location.href = "https://www.fiverr.com/s/5r9ejaE";
+    }, 1500);
+  }
+</script>
+
+</body>
+</html>
